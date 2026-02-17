@@ -1,0 +1,17 @@
+{
+  "name": "express-crash-project",
+  "version": "1.0.0",
+  "description": "learning backend with express project on udemy with Hitesh Choudhary",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "keywords": [
+    "express",
+    "project"
+  ],
+  "author": "jihad khan",
+  "license": "ISC"
+}
